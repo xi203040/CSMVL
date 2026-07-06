@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data and generated artifacts
+Datasets/
+generate_data/
+generated_data/
+results/
+result/
+figures/
+*.h5
+*.h5ad
+*.loom
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.pth
+*.pt
+*.ckpt
+*.csv
+
+# Logs
+*.log
+*.out
+*.err

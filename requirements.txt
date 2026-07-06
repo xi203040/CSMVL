@@ -1,0 +1,12 @@
+anndata
+h5py
+matplotlib
+numpy
+pandas
+scanpy
+scikit-learn
+scikit-misc
+scipy
+seaborn
+sympy
+torch
